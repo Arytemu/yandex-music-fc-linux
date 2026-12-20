@@ -1,0 +1,4 @@
+app/
+backup/
+*.pyc
+__pycache__/

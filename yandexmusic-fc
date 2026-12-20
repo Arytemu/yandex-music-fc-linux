@@ -1,0 +1,4 @@
+#!/bin/sh
+# Yandex Music with F_ckCensor patch (user-local copy)
+unset ELECTRON_RUN_AS_NODE
+exec "$HOME/.local/share/yandex-music-fc/app/yandexmusic" "$@"
